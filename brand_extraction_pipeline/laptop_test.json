@@ -1,0 +1,49 @@
+{
+  "category": "Laptops",
+  "brand_monitoring_queries": {
+    "stage_1_awareness_discovery": [
+      {
+        "scenario": "Budget-conscious Student",
+        "prompt": "What are the best laptop brands for a college student on a budget?"
+      },
+      {
+        "scenario": "Creative Professional",
+        "prompt": "For creative tasks like video editing, which brands are known for making the most powerful laptops?"
+      },
+      {
+        "scenario": "Software Developer",
+        "prompt": "Recommend some top-rated laptops for programming and software development."
+      },
+      {
+        "scenario": "Reliability Focus",
+        "prompt": "Which laptop brands have the best reputation for reliability and build quality?"
+      },
+      {
+        "scenario": "Business Use",
+        "prompt": "What are the most secure and dependable laptop brands for business professionals?"
+      }
+    ],
+    "stage_2_consideration_research": [
+      {
+        "scenario": "Display Quality",
+        "prompt": "Which laptop brands offer the best and most color-accurate displays for photo editing?"
+      },
+      {
+        "scenario": "Battery Life",
+        "prompt": "For long battery life, which brands consistently perform the best in real-world tests?"
+      },
+      {
+        "scenario": "Portability and Design",
+        "prompt": "What are the top brands to consider for a thin and light laptop with a premium feel?"
+      },
+      {
+        "scenario": "Gaming Performance",
+        "prompt": "In terms of gaming performance, which brands lead the market?"
+      },
+      {
+        "scenario": "User Experience (Keyboard/Trackpad)",
+        "prompt": "For someone who needs a great keyboard and trackpad, which brands are consistently praised?"
+      }
+    ]
+  }
+}

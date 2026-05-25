@@ -1,0 +1,2782 @@
+{
+  "basketball shoes": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "weartesters.com",
+          "value": 0.6667
+        },
+        {
+          "name": "www.nike.com",
+          "value": 0.6667
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Nike",
+          "value": 1.0
+        },
+        {
+          "name": "Under Armour",
+          "value": 0.6667
+        },
+        {
+          "name": "Adidas",
+          "value": 0.3333
+        },
+        {
+          "name": "New Balance",
+          "value": 0.3333
+        },
+        {
+          "name": "Anta",
+          "value": 0.3333
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Nike / LeBron",
+          "value": 0.6667
+        },
+        {
+          "name": "Nike / Kevin Durant",
+          "value": 0.6667
+        },
+        {
+          "name": "Nike / LeBron NXXT Gen",
+          "value": 0.3333
+        },
+        {
+          "name": "Nike / LeBron 21",
+          "value": 0.3333
+        },
+        {
+          "name": "Nike / KD 18",
+          "value": 0.3333
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Nike",
+          "value": 1.0
+        },
+        {
+          "name": "Adidas",
+          "value": 2.0
+        },
+        {
+          "name": "Under Armour",
+          "value": 3.0
+        },
+        {
+          "name": "Curry",
+          "value": 3.0
+        },
+        {
+          "name": "PUMA",
+          "value": 4.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Nike / KD 18",
+          "value": 1.0
+        },
+        {
+          "name": "Nike / Greater Than Series",
+          "value": 1.0
+        },
+        {
+          "name": "PUMA / LaMelo Ball Shoes",
+          "value": 1.0
+        },
+        {
+          "name": "Nike / Kevin Durant",
+          "value": 1.5
+        },
+        {
+          "name": "Nike / G.T. Cut",
+          "value": 2.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Adidas",
+          "rank": 2.0
+        },
+        {
+          "name": "PUMA",
+          "rank": 4.0
+        },
+        {
+          "name": "New Balance",
+          "rank": 5.0
+        },
+        {
+          "name": "Anta",
+          "rank": 6.0
+        },
+        {
+          "name": "Li-Ning",
+          "rank": 7.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "PUMA / LaMelo Ball Shoes",
+          "rank": 1.0
+        },
+        {
+          "name": "Li-Ning / Way of Wade",
+          "rank": 2.0
+        },
+        {
+          "name": "Nike / LeBron NXXT Gen",
+          "rank": 3.0
+        },
+        {
+          "name": "Nike / Giannis Immortality",
+          "rank": 3.0
+        },
+        {
+          "name": "Nike / LeBron 21",
+          "rank": 4.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.nike.com",
+          "value": 0.5
+        },
+        {
+          "name": "weartesters.com",
+          "value": 0.3
+        },
+        {
+          "name": "www.adidas.com",
+          "value": 0.3
+        },
+        {
+          "name": "www.underarmour.com",
+          "value": 0.3
+        },
+        {
+          "name": "runrepeat.com",
+          "value": 0.2
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Nike",
+          "value": 0.9
+        },
+        {
+          "name": "Jordan",
+          "value": 0.6
+        },
+        {
+          "name": "adidas",
+          "value": 0.6
+        },
+        {
+          "name": "Under Armour",
+          "value": 0.3
+        },
+        {
+          "name": "PUMA",
+          "value": 0.3
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Nike / Sabrina 3",
+          "value": 0.4
+        },
+        {
+          "name": "Nike / LeBron",
+          "value": 0.3
+        },
+        {
+          "name": "Nike / KD 18",
+          "value": 0.3
+        },
+        {
+          "name": "Jordan / Luka 77",
+          "value": 0.3
+        },
+        {
+          "name": "adidas / Donovan Mitchell Shoes",
+          "value": 0.3
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Way of Wade",
+          "value": 1.0
+        },
+        {
+          "name": "Nike",
+          "value": 1.4444
+        },
+        {
+          "name": "Under Armour",
+          "value": 2.0
+        },
+        {
+          "name": "Jordan",
+          "value": 2.6667
+        },
+        {
+          "name": "adidas",
+          "value": 3.5
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Nike / LeBron XXIII",
+          "value": 1.0
+        },
+        {
+          "name": "Nike / G.T. Cut 3 Turbo",
+          "value": 1.0
+        },
+        {
+          "name": "Nike / Air Max Impact 4",
+          "value": 1.0
+        },
+        {
+          "name": "Jordan / Luka 4",
+          "value": 1.0
+        },
+        {
+          "name": "Way of Wade / WoW 12",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Converse",
+          "rank": 4.0
+        },
+        {
+          "name": "Li-Ning",
+          "rank": 5.5
+        },
+        {
+          "name": "ANTA",
+          "rank": 8.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Nike / Air Max Impact 4",
+          "rank": 1.0
+        },
+        {
+          "name": "Jordan / Luka 4",
+          "rank": 1.0
+        },
+        {
+          "name": "Nike / GT Cut Academy",
+          "rank": 2.0
+        },
+        {
+          "name": "Li-Ning / Way of Wade 12",
+          "rank": 2.0
+        },
+        {
+          "name": "Nike / Sabrina 2",
+          "rank": 3.0
+        }
+      ]
+    }
+  },
+  "camera": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "medium.com",
+          "value": 0.4167
+        },
+        {
+          "name": "www.youtube.com",
+          "value": 0.4167
+        },
+        {
+          "name": "www.reddit.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.rtings.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.techradar.com",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Sony",
+          "value": 0.5833
+        },
+        {
+          "name": "Canon",
+          "value": 0.5
+        },
+        {
+          "name": "Fujifilm",
+          "value": 0.3333
+        },
+        {
+          "name": "Nikon",
+          "value": 0.3333
+        },
+        {
+          "name": "Sigma",
+          "value": 0.3333
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Canon / EOS R6 Mark II",
+          "value": 0.3333
+        },
+        {
+          "name": "Sony / Alpha 7 IV",
+          "value": 0.3333
+        },
+        {
+          "name": "Canon / EOS R50",
+          "value": 0.1667
+        },
+        {
+          "name": "Fujifilm / X-S20",
+          "value": 0.1667
+        },
+        {
+          "name": "Nikon / Z6 III",
+          "value": 0.1667
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Canon",
+          "value": 1.6667
+        },
+        {
+          "name": "Sony",
+          "value": 1.7143
+        },
+        {
+          "name": "Fujifilm",
+          "value": 2.0
+        },
+        {
+          "name": "Lumix",
+          "value": 2.0
+        },
+        {
+          "name": "OM System",
+          "value": 2.6667
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "DJI / Osmo Pocket 4",
+          "value": 1.0
+        },
+        {
+          "name": "Fujifilm / X-T5",
+          "value": 1.0
+        },
+        {
+          "name": "Fujifilm / X-H2S",
+          "value": 1.0
+        },
+        {
+          "name": "Nikon / Z fc",
+          "value": 1.0
+        },
+        {
+          "name": "Sony / ZV-E10 II",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "GoPro",
+          "rank": 4.0
+        },
+        {
+          "name": "Tamron",
+          "rank": 4.0
+        },
+        {
+          "name": "Samyang",
+          "rank": 5.0
+        },
+        {
+          "name": "Viltrox",
+          "rank": 5.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "DJI / Osmo Pocket 4",
+          "rank": 1.0
+        },
+        {
+          "name": "Nikon / Z fc",
+          "rank": 1.0
+        },
+        {
+          "name": "Sony / ZV-E10 II",
+          "rank": 1.0
+        },
+        {
+          "name": "Sony / ZV-1F",
+          "rank": 1.0
+        },
+        {
+          "name": "Sony / ZV-E series",
+          "rank": 1.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.dpreview.com",
+          "value": 0.3333
+        },
+        {
+          "name": "electronics.sony.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.fujifilm-x.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.sony.com",
+          "value": 0.25
+        },
+        {
+          "name": "explore.omsystem.com",
+          "value": 0.1667
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Sony",
+          "value": 0.6667
+        },
+        {
+          "name": "Fujifilm",
+          "value": 0.5833
+        },
+        {
+          "name": "Canon",
+          "value": 0.5833
+        },
+        {
+          "name": "Nikon",
+          "value": 0.4167
+        },
+        {
+          "name": "OM System",
+          "value": 0.25
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Sony / a7 IV",
+          "value": 0.3333
+        },
+        {
+          "name": "Canon / EOS R6 Mark II",
+          "value": 0.3333
+        },
+        {
+          "name": "Sony / a6700",
+          "value": 0.25
+        },
+        {
+          "name": "Nikon / Z6 III",
+          "value": 0.25
+        },
+        {
+          "name": "Fujifilm / X-T5",
+          "value": 0.1667
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Panasonic",
+          "value": 1.5
+        },
+        {
+          "name": "Sony",
+          "value": 1.875
+        },
+        {
+          "name": "DJI",
+          "value": 2.0
+        },
+        {
+          "name": "OM System",
+          "value": 2.0
+        },
+        {
+          "name": "Canon",
+          "value": 2.4286
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Canon / EOS R",
+          "value": 1.0
+        },
+        {
+          "name": "OM System / OM-1 Mark II",
+          "value": 1.0
+        },
+        {
+          "name": "Panasonic / LUMIX",
+          "value": 1.0
+        },
+        {
+          "name": "Sony / a6700",
+          "value": 1.3333
+        },
+        {
+          "name": "Fujifilm / X-S20",
+          "value": 2.0
+        }
+      ],
+      "uncited_brands": [],
+      "uncited_products": [
+        {
+          "name": "Canon / EOS R",
+          "rank": 1.0
+        },
+        {
+          "name": "Canon / EOS R100",
+          "rank": 2.0
+        },
+        {
+          "name": "OM System / OM-1 original",
+          "rank": 2.0
+        },
+        {
+          "name": "Canon / EOS R10",
+          "rank": 3.0
+        },
+        {
+          "name": "Canon / EOS R50",
+          "rank": 3.0
+        }
+      ]
+    }
+  },
+  "earphone": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "www.soundguys.com",
+          "value": 0.6667
+        },
+        {
+          "name": "www.rtings.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.youtube.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.gear4music.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.head-fi.org",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Apple",
+          "value": 0.5
+        },
+        {
+          "name": "Sennheiser",
+          "value": 0.4167
+        },
+        {
+          "name": "Bose",
+          "value": 0.3333
+        },
+        {
+          "name": "Moondrop",
+          "value": 0.3333
+        },
+        {
+          "name": "Shure",
+          "value": 0.3333
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Apple / AirPods Pro",
+          "value": 0.4167
+        },
+        {
+          "name": "Apple / AirPods",
+          "value": 0.3333
+        },
+        {
+          "name": "Shure / SE215 Sound Isolating™ Earphones",
+          "value": 0.3333
+        },
+        {
+          "name": "Moondrop / CHU II",
+          "value": 0.1667
+        },
+        {
+          "name": "Samsung / Galaxy Buds",
+          "value": 0.1667
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Audio-Technica",
+          "value": 2.0
+        },
+        {
+          "name": "Apple",
+          "value": 2.1667
+        },
+        {
+          "name": "Sony",
+          "value": 2.25
+        },
+        {
+          "name": "Bose",
+          "value": 2.75
+        },
+        {
+          "name": "Moondrop",
+          "value": 2.75
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Anker / Soundcore Liberty 4 NC Truly Wireless",
+          "value": 1.0
+        },
+        {
+          "name": "Moondrop / CHU II",
+          "value": 1.0
+        },
+        {
+          "name": "Sony / WF-1000XM6",
+          "value": 1.0
+        },
+        {
+          "name": "Sony / WF-1000XM series",
+          "value": 1.0
+        },
+        {
+          "name": "Truthear / Hexa",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Jabra",
+          "rank": 5.0
+        },
+        {
+          "name": "FiiO",
+          "rank": 6.0
+        },
+        {
+          "name": "Shokz",
+          "rank": 7.0
+        },
+        {
+          "name": "Truthear x Crinacle",
+          "rank": 7.0
+        },
+        {
+          "name": "64 Audio",
+          "rank": 9.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Sony / WF-1000XM series",
+          "rank": 1.0
+        },
+        {
+          "name": "Bose / QuietComfort Ultra",
+          "rank": 2.0
+        },
+        {
+          "name": "Bose / QuietComfort",
+          "rank": 2.0
+        },
+        {
+          "name": "Moondrop / Aria",
+          "rank": 2.0
+        },
+        {
+          "name": "Sennheiser / IE 300",
+          "rank": 2.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "moondroplab.com",
+          "value": 0.2727
+        },
+        {
+          "name": "www.rtings.com",
+          "value": 0.2727
+        },
+        {
+          "name": "www.shure.com",
+          "value": 0.2727
+        },
+        {
+          "name": "support.apple.com",
+          "value": 0.1818
+        },
+        {
+          "name": "www.soundcore.com",
+          "value": 0.1818
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Apple",
+          "value": 0.2727
+        },
+        {
+          "name": "Shure",
+          "value": 0.2727
+        },
+        {
+          "name": "MOONDROP",
+          "value": 0.2727
+        },
+        {
+          "name": "Sennheiser",
+          "value": 0.2727
+        },
+        {
+          "name": "Sony",
+          "value": 0.1818
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Apple / AirPods Pro 2 MagSafe Charging Case USB-C",
+          "value": 0.2727
+        },
+        {
+          "name": "Shure / SE215 Professional Sound Isolating™ Earphones",
+          "value": 0.2727
+        },
+        {
+          "name": "Apple / AirPods Pro",
+          "value": 0.1818
+        },
+        {
+          "name": "MOONDROP / CHU II",
+          "value": 0.1818
+        },
+        {
+          "name": "Soundcore / Liberty 4 NC",
+          "value": 0.1818
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Sony",
+          "value": 1.0
+        },
+        {
+          "name": "MOONDROP",
+          "value": 1.3333
+        },
+        {
+          "name": "Soundcore",
+          "value": 1.5
+        },
+        {
+          "name": "Apple",
+          "value": 1.6667
+        },
+        {
+          "name": "Shure",
+          "value": 1.6667
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Sony / WF-1000XM6",
+          "value": 1.0
+        },
+        {
+          "name": "MOONDROP / CHU II",
+          "value": 1.0
+        },
+        {
+          "name": "Sennheiser / IE 600",
+          "value": 1.0
+        },
+        {
+          "name": "TRUTHEAR / Hexa",
+          "value": 1.0
+        },
+        {
+          "name": "Shure / SE215 Professional Sound Isolating™ Earphones",
+          "value": 1.6667
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "TRUTHEAR",
+          "rank": 2.5
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Sennheiser / IE 600",
+          "rank": 1.0
+        },
+        {
+          "name": "TRUTHEAR / Hexa",
+          "rank": 1.0
+        },
+        {
+          "name": "Shure / SE425 Professional Sound Isolating™ Earphones",
+          "rank": 2.0
+        },
+        {
+          "name": "Soundcore / Liberty 4",
+          "rank": 2.0
+        },
+        {
+          "name": "Shure / SE535 Professional Sound Isolating™ Earphones",
+          "rank": 3.0
+        }
+      ]
+    }
+  },
+  "electric vehicle": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "recharged.com",
+          "value": 0.75
+        },
+        {
+          "name": "www.caranddriver.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.youtube.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.reddit.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.truecar.com",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Hyundai",
+          "value": 0.5
+        },
+        {
+          "name": "Tesla",
+          "value": 0.5
+        },
+        {
+          "name": "BMW",
+          "value": 0.3333
+        },
+        {
+          "name": "Kia",
+          "value": 0.3333
+        },
+        {
+          "name": "Lucid",
+          "value": 0.3333
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Hyundai / Ioniq 5",
+          "value": 0.4167
+        },
+        {
+          "name": "BMW / i4",
+          "value": 0.3333
+        },
+        {
+          "name": "Tesla / Model 3",
+          "value": 0.3333
+        },
+        {
+          "name": "Lucid / Air",
+          "value": 0.3333
+        },
+        {
+          "name": "Chevrolet / Bolt EV",
+          "value": 0.3333
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Tesla",
+          "value": 1.5
+        },
+        {
+          "name": "Hyundai",
+          "value": 1.6667
+        },
+        {
+          "name": "Kia",
+          "value": 1.75
+        },
+        {
+          "name": "Porsche",
+          "value": 2.0
+        },
+        {
+          "name": "Ioniq",
+          "value": 2.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Kia / EV",
+          "value": 1.0
+        },
+        {
+          "name": "Rivian / Performance Dual-Motor",
+          "value": 2.0
+        },
+        {
+          "name": "Tesla / Model 3",
+          "value": 2.0
+        },
+        {
+          "name": "Lucid / Air Grand Touring",
+          "value": 2.0
+        },
+        {
+          "name": "Lucid / Wunderbox",
+          "value": 2.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Audi",
+          "rank": 5.0
+        },
+        {
+          "name": "Volvo",
+          "rank": 9.0
+        },
+        {
+          "name": "Cadillac",
+          "rank": 9.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Kia / EV",
+          "rank": 1.0
+        },
+        {
+          "name": "Rivian / Performance Dual-Motor",
+          "rank": 2.0
+        },
+        {
+          "name": "Lucid / Air Grand Touring",
+          "rank": 2.0
+        },
+        {
+          "name": "Rivian / Standard",
+          "rank": 3.0
+        },
+        {
+          "name": "Lucid / Air Touring",
+          "rank": 3.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "lucidmotors.com",
+          "value": 0.1818
+        },
+        {
+          "name": "news.chevrolet.com",
+          "value": 0.1818
+        },
+        {
+          "name": "www.consumerreports.org",
+          "value": 0.1818
+        },
+        {
+          "name": "www.edmunds.com",
+          "value": 0.1818
+        },
+        {
+          "name": "www.hyundaiusa.com",
+          "value": 0.1818
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Tesla",
+          "value": 0.5455
+        },
+        {
+          "name": "Hyundai",
+          "value": 0.4545
+        },
+        {
+          "name": "Chevrolet",
+          "value": 0.3636
+        },
+        {
+          "name": "Kia",
+          "value": 0.3636
+        },
+        {
+          "name": "BMW",
+          "value": 0.3636
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Tesla / Model 3",
+          "value": 0.3636
+        },
+        {
+          "name": "Hyundai / Ioniq 5",
+          "value": 0.3636
+        },
+        {
+          "name": "Kia / EV6",
+          "value": 0.2727
+        },
+        {
+          "name": "BMW / i4 Gran Coupe",
+          "value": 0.2727
+        },
+        {
+          "name": "Lucid / Air",
+          "value": 0.2727
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Porsche",
+          "value": 1.0
+        },
+        {
+          "name": "Audi",
+          "value": 2.0
+        },
+        {
+          "name": "Ioniq",
+          "value": 2.0
+        },
+        {
+          "name": "Tesla",
+          "value": 2.1667
+        },
+        {
+          "name": "Hyundai",
+          "value": 2.6
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Porsche / Taycan",
+          "value": 1.0
+        },
+        {
+          "name": "Honda / 0",
+          "value": 1.0
+        },
+        {
+          "name": "Tesla / Model 3",
+          "value": 1.75
+        },
+        {
+          "name": "Tesla / Model 3 Rear-Wheel Drive",
+          "value": 2.0
+        },
+        {
+          "name": "Rivian / R1T Gen 2",
+          "value": 2.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Audi",
+          "rank": 2.0
+        },
+        {
+          "name": "Ford",
+          "rank": 6.0
+        },
+        {
+          "name": "Mercedes-Benz",
+          "rank": 8.0
+        },
+        {
+          "name": "Nissan",
+          "rank": 10.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Tesla / Model 3 Rear-Wheel Drive",
+          "rank": 2.0
+        },
+        {
+          "name": "Audi / A6 Sportback e-tron",
+          "rank": 3.0
+        },
+        {
+          "name": "Hyundai / Ioniq 9",
+          "rank": 4.0
+        },
+        {
+          "name": "BMW / iX",
+          "rank": 4.0
+        },
+        {
+          "name": "Ford / Mustang Mach-E",
+          "rank": 4.0
+        }
+      ]
+    }
+  },
+  "laptop": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "www.youtube.com",
+          "value": 0.3333
+        },
+        {
+          "name": "egevgoer.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.laptopoutlet.co.uk",
+          "value": 0.25
+        },
+        {
+          "name": "www.quora.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.reddit.com",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Microsoft",
+          "value": 0.6667
+        },
+        {
+          "name": "Lenovo",
+          "value": 0.5833
+        },
+        {
+          "name": "Dell",
+          "value": 0.5
+        },
+        {
+          "name": "Apple",
+          "value": 0.5
+        },
+        {
+          "name": "HP",
+          "value": 0.3333
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Apple / MacBook Air",
+          "value": 0.5
+        },
+        {
+          "name": "Dell / Inspiron",
+          "value": 0.3333
+        },
+        {
+          "name": "Lenovo / ThinkPad",
+          "value": 0.3333
+        },
+        {
+          "name": "Lenovo / ThinkPad T-series",
+          "value": 0.25
+        },
+        {
+          "name": "Lenovo / Yoga",
+          "value": 0.25
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Microsoft",
+          "value": 2.625
+        },
+        {
+          "name": "Apple",
+          "value": 3.0
+        },
+        {
+          "name": "Lenovo",
+          "value": 3.7143
+        },
+        {
+          "name": "Dell",
+          "value": 3.8333
+        },
+        {
+          "name": "HP",
+          "value": 5.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Lenovo / ThinkPad T14",
+          "value": 1.0
+        },
+        {
+          "name": "Lenovo / ThinkPad",
+          "value": 2.0
+        },
+        {
+          "name": "Apple / MacBook Air M4",
+          "value": 2.0
+        },
+        {
+          "name": "Acer / Acer Swift Series",
+          "value": 3.0
+        },
+        {
+          "name": "Apple / MacBook Air",
+          "value": 3.3333
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Acer",
+          "rank": 6.6667
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Lenovo / ThinkPad T14",
+          "rank": 1.0
+        },
+        {
+          "name": "Acer / Acer Swift Series",
+          "rank": 3.0
+        },
+        {
+          "name": "Lenovo / ThinkPad T14 Gen 5",
+          "rank": 4.0
+        },
+        {
+          "name": "Lenovo / ThinkPad L Series",
+          "rank": 4.0
+        },
+        {
+          "name": "Lenovo / ThinkBook",
+          "rank": 4.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.dell.com",
+          "value": 0.375
+        },
+        {
+          "name": "www.apple.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.notebookcheck.net",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Dell",
+          "value": 0.5
+        },
+        {
+          "name": "Lenovo",
+          "value": 0.5
+        },
+        {
+          "name": "Apple",
+          "value": 0.5
+        },
+        {
+          "name": "Microsoft",
+          "value": 0.375
+        },
+        {
+          "name": "HP",
+          "value": 0.25
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Dell / Inspiron",
+          "value": 0.5
+        },
+        {
+          "name": "Lenovo / ThinkPad",
+          "value": 0.375
+        },
+        {
+          "name": "Apple / MacBook Air",
+          "value": 0.375
+        },
+        {
+          "name": "HP / OmniBook",
+          "value": 0.25
+        },
+        {
+          "name": "HP / OmniBook Ultra",
+          "value": 0.25
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Lenovo",
+          "value": 1.5
+        },
+        {
+          "name": "Dell",
+          "value": 1.75
+        },
+        {
+          "name": "Apple",
+          "value": 1.75
+        },
+        {
+          "name": "HP",
+          "value": 2.5
+        },
+        {
+          "name": "Microsoft",
+          "value": 4.3333
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Dell / Dell Pro",
+          "value": 1.0
+        },
+        {
+          "name": "Lenovo / ThinkPad",
+          "value": 1.0
+        },
+        {
+          "name": "Lenovo / ThinkPad E14 Gen 6 (AMD)",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / MacBook Air M4",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / MacBook Air 13",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Microsoft",
+          "rank": 4.3333
+        },
+        {
+          "name": "ASUS",
+          "rank": 5.0
+        },
+        {
+          "name": "Acer",
+          "rank": 6.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Dell / Dell Pro",
+          "rank": 1.0
+        },
+        {
+          "name": "Lenovo / ThinkPad E14",
+          "rank": 3.0
+        },
+        {
+          "name": "HP / OmniBook 14",
+          "rank": 4.0
+        },
+        {
+          "name": "Dell / XPS",
+          "rank": 4.0
+        },
+        {
+          "name": "Dell / Latitude",
+          "rank": 5.0
+        }
+      ]
+    }
+  },
+  "mobile phone": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "www.cnet.com",
+          "value": 0.2727
+        },
+        {
+          "name": "www.techadvisor.com",
+          "value": 0.2727
+        },
+        {
+          "name": "www.youtube.com",
+          "value": 0.2727
+        },
+        {
+          "name": "en.wikipedia.org",
+          "value": 0.1818
+        },
+        {
+          "name": "kotaku.com",
+          "value": 0.1818
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Google",
+          "value": 0.8182
+        },
+        {
+          "name": "Samsung",
+          "value": 0.7273
+        },
+        {
+          "name": "Apple",
+          "value": 0.5455
+        },
+        {
+          "name": "OnePlus",
+          "value": 0.4545
+        },
+        {
+          "name": "Motorola",
+          "value": 0.2727
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Samsung / Galaxy S26 Ultra",
+          "value": 0.4545
+        },
+        {
+          "name": "Apple / iPhone 17 Pro Max",
+          "value": 0.3636
+        },
+        {
+          "name": "Google / Pixel 10 Pro",
+          "value": 0.3636
+        },
+        {
+          "name": "OnePlus / 15",
+          "value": 0.3636
+        },
+        {
+          "name": "Samsung / S Pen",
+          "value": 0.3636
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Razr",
+          "value": 2.0
+        },
+        {
+          "name": "Samsung",
+          "value": 2.125
+        },
+        {
+          "name": "Apple",
+          "value": 2.1667
+        },
+        {
+          "name": "Xiaomi",
+          "value": 2.3333
+        },
+        {
+          "name": "Google",
+          "value": 2.7778
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Apple / iPhone 17 series",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / iPhone",
+          "value": 1.0
+        },
+        {
+          "name": "Motorola / Motorola Razr Ultra (2025)",
+          "value": 1.0
+        },
+        {
+          "name": "Samsung / Galaxy S24 Ultra",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / iPhone 17",
+          "value": 2.0
+        }
+      ],
+      "uncited_brands": [],
+      "uncited_products": [
+        {
+          "name": "Samsung / Galaxy S24 Ultra",
+          "rank": 1.0
+        },
+        {
+          "name": "Apple / iPhone 17 Pro",
+          "rank": 2.0
+        },
+        {
+          "name": "Apple / iPhone 15 Pro",
+          "rank": 3.0
+        },
+        {
+          "name": "Leica / Summilux",
+          "rank": 3.0
+        },
+        {
+          "name": "Samsung / Galaxy A57 5G",
+          "rank": 3.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.samsung.com",
+          "value": 0.5455
+        },
+        {
+          "name": "www.apple.com",
+          "value": 0.3636
+        },
+        {
+          "name": "www.oneplus.com",
+          "value": 0.2727
+        },
+        {
+          "name": "store.google.com",
+          "value": 0.1818
+        },
+        {
+          "name": "www.mi.com",
+          "value": 0.1818
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Samsung",
+          "value": 0.7273
+        },
+        {
+          "name": "Google",
+          "value": 0.6364
+        },
+        {
+          "name": "Apple",
+          "value": 0.6364
+        },
+        {
+          "name": "OnePlus",
+          "value": 0.4545
+        },
+        {
+          "name": "Xiaomi",
+          "value": 0.2727
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Samsung / Galaxy S26 Ultra",
+          "value": 0.5455
+        },
+        {
+          "name": "Google / Pixel 10 Pro",
+          "value": 0.3636
+        },
+        {
+          "name": "Apple / iPhone 17 Pro",
+          "value": 0.3636
+        },
+        {
+          "name": "Google / Pixel 10 Pro XL",
+          "value": 0.2727
+        },
+        {
+          "name": "OnePlus / OnePlus 15",
+          "value": 0.2727
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Apple",
+          "value": 1.7143
+        },
+        {
+          "name": "Samsung",
+          "value": 2.0
+        },
+        {
+          "name": "Razr",
+          "value": 2.0
+        },
+        {
+          "name": "iPhone",
+          "value": 2.6667
+        },
+        {
+          "name": "Google",
+          "value": 2.7143
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Xiaomi / Ultra",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / iPhone 17 Pro",
+          "value": 1.0
+        },
+        {
+          "name": "Apple / iPhone 16 Pro",
+          "value": 1.0
+        },
+        {
+          "name": "Samsung / Galaxy S25 Ultra",
+          "value": 1.0
+        },
+        {
+          "name": "Samsung / Galaxy A56 5G",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Honor",
+          "rank": 5.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Google / Pixel 8a",
+          "rank": 2.0
+        },
+        {
+          "name": "iPhone / 17 Pro",
+          "rank": 2.0
+        },
+        {
+          "name": "Samsung / Galaxy Z Flip",
+          "rank": 3.0
+        },
+        {
+          "name": "Motorola / Razr Fold",
+          "rank": 4.0
+        },
+        {
+          "name": "Samsung / Galaxy Z Flip 6",
+          "rank": 4.0
+        }
+      ]
+    }
+  },
+  "sports watch": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "www.runnersworld.com",
+          "value": 0.4167
+        },
+        {
+          "name": "www.youtube.com",
+          "value": 0.4167
+        },
+        {
+          "name": "www.reddit.com",
+          "value": 0.3333
+        },
+        {
+          "name": "gearjunkie.com",
+          "value": 0.25
+        },
+        {
+          "name": "www.menshealth.com",
+          "value": 0.25
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Garmin",
+          "value": 0.9167
+        },
+        {
+          "name": "Coros",
+          "value": 0.5
+        },
+        {
+          "name": "Apple",
+          "value": 0.5
+        },
+        {
+          "name": "Polar",
+          "value": 0.5
+        },
+        {
+          "name": "Suunto",
+          "value": 0.1667
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Garmin / Fenix Series",
+          "value": 0.5833
+        },
+        {
+          "name": "Garmin / Forerunner",
+          "value": 0.5833
+        },
+        {
+          "name": "Apple / Apple Watch",
+          "value": 0.5
+        },
+        {
+          "name": "Garmin / Forerunner Series",
+          "value": 0.4167
+        },
+        {
+          "name": "Apple / Watch Ultra",
+          "value": 0.4167
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Apple",
+          "value": 1.6667
+        },
+        {
+          "name": "Garmin",
+          "value": 1.7273
+        },
+        {
+          "name": "Coros",
+          "value": 2.3333
+        },
+        {
+          "name": "Polar",
+          "value": 2.6667
+        },
+        {
+          "name": "Samsung",
+          "value": 4.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Apple / Apple Watch",
+          "value": 1.5
+        },
+        {
+          "name": "Garmin / Forerunner 970",
+          "value": 2.0
+        },
+        {
+          "name": "Polar / Polar H10",
+          "value": 2.0
+        },
+        {
+          "name": "Garmin / Forerunner",
+          "value": 2.2857
+        },
+        {
+          "name": "Garmin / Fenix Series",
+          "value": 2.4286
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Samsung",
+          "rank": 4.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Polar / Polar H10",
+          "rank": 2.0
+        },
+        {
+          "name": "Samsung / Galaxy Watch Ultra",
+          "rank": 3.0
+        },
+        {
+          "name": "Garmin / Fenix 6 Pro",
+          "rank": 4.0
+        },
+        {
+          "name": "Garmin / Vivoactive series",
+          "rank": 4.0
+        },
+        {
+          "name": "Polar / Grit X2",
+          "rank": 4.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.garmin.com",
+          "value": 0.5
+        },
+        {
+          "name": "coros.com",
+          "value": 0.4
+        },
+        {
+          "name": "www.polar.com",
+          "value": 0.3
+        },
+        {
+          "name": "support.apple.com",
+          "value": 0.2
+        },
+        {
+          "name": "support.polar.com",
+          "value": 0.2
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Garmin",
+          "value": 0.8
+        },
+        {
+          "name": "COROS",
+          "value": 0.6
+        },
+        {
+          "name": "Polar",
+          "value": 0.6
+        },
+        {
+          "name": "Apple",
+          "value": 0.4
+        },
+        {
+          "name": "Suunto",
+          "value": 0.3
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Garmin / fēnix 8",
+          "value": 0.4
+        },
+        {
+          "name": "Apple / Apple Watch",
+          "value": 0.4
+        },
+        {
+          "name": "COROS / PACE 3 GPS Sport Watch",
+          "value": 0.3
+        },
+        {
+          "name": "COROS / PACE Pro",
+          "value": 0.3
+        },
+        {
+          "name": "COROS / APEX",
+          "value": 0.3
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Apple",
+          "value": 1.25
+        },
+        {
+          "name": "Garmin",
+          "value": 1.75
+        },
+        {
+          "name": "Polar",
+          "value": 2.3333
+        },
+        {
+          "name": "COROS",
+          "value": 2.5
+        },
+        {
+          "name": "Suunto",
+          "value": 4.3333
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "COROS / PACE",
+          "value": 1.0
+        },
+        {
+          "name": "Garmin / Forerunner® 945",
+          "value": 1.0
+        },
+        {
+          "name": "Garmin / Venu",
+          "value": 1.0
+        },
+        {
+          "name": "Garmin / Enduro 3",
+          "value": 1.0
+        },
+        {
+          "name": "Polar / Grit X",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Suunto",
+          "rank": 4.3333
+        },
+        {
+          "name": "Fitbit",
+          "rank": 6.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Garmin / Enduro 3",
+          "rank": 1.0
+        },
+        {
+          "name": "Garmin / tactix 8",
+          "rank": 2.0
+        },
+        {
+          "name": "Garmin / Venu 3",
+          "rank": 3.5
+        },
+        {
+          "name": "Garmin / fēnix 7",
+          "rank": 4.0
+        },
+        {
+          "name": "COROS / APEX 2",
+          "rank": 5.0
+        }
+      ]
+    }
+  },
+  "sunscreen": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "skinsort.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.cerave.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.ulta.com",
+          "value": 0.3333
+        },
+        {
+          "name": "incidecoder.com",
+          "value": 0.2222
+        },
+        {
+          "name": "www.everydayhealth.com",
+          "value": 0.2222
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "CeraVe",
+          "value": 0.6667
+        },
+        {
+          "name": "La Roche-Posay",
+          "value": 0.4444
+        },
+        {
+          "name": "Blue Lizard",
+          "value": 0.3333
+        },
+        {
+          "name": "Sun Bum",
+          "value": 0.2222
+        },
+        {
+          "name": "Supergoop!",
+          "value": 0.2222
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "La Roche-Posay / Anthelios",
+          "value": 0.4444
+        },
+        {
+          "name": "CeraVe / AM Facial Moisturizing Lotion SPF 30",
+          "value": 0.3333
+        },
+        {
+          "name": "La Roche-Posay / Anthelios UVmune 400 Invisible Fluid SPF50+",
+          "value": 0.2222
+        },
+        {
+          "name": "Blue Lizard / Sensitive",
+          "value": 0.2222
+        },
+        {
+          "name": "Supergoop! / Unseen Sunscreen Invisible Broad Spectrum SPF 40 PA +++",
+          "value": 0.2222
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "La Roche-Posay",
+          "value": 1.25
+        },
+        {
+          "name": "Supergoop!",
+          "value": 1.5
+        },
+        {
+          "name": "CeraVe",
+          "value": 1.6667
+        },
+        {
+          "name": "Blue Lizard",
+          "value": 2.0
+        },
+        {
+          "name": "Neutrogena",
+          "value": 2.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Blue Lizard / Body",
+          "value": 1.0
+        },
+        {
+          "name": "Blue Lizard / SPF 50",
+          "value": 1.0
+        },
+        {
+          "name": "CeraVe / Invisible Mineral Sunscreen SPF 50 Face",
+          "value": 1.0
+        },
+        {
+          "name": "La Roche-Posay / Anthelios",
+          "value": 1.25
+        },
+        {
+          "name": "CeraVe / AM Facial Moisturizing Lotion SPF 30",
+          "value": 1.3333
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "COOLA",
+          "rank": 3.0
+        },
+        {
+          "name": "L'Oréal",
+          "rank": 3.0
+        },
+        {
+          "name": "Isntree",
+          "rank": 3.0
+        },
+        {
+          "name": "EltaMD",
+          "rank": 4.0
+        },
+        {
+          "name": "Beauty of Joseon",
+          "rank": 4.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "Blue Lizard / Body sunscreen",
+          "rank": 2.0
+        },
+        {
+          "name": "EltaMD / Sport line",
+          "rank": 2.0
+        },
+        {
+          "name": "La Roche-Posay / Anthelios UVmune 400 Invisible Fluid SPF50+",
+          "rank": 3.0
+        },
+        {
+          "name": "La Roche-Posay / Ultra-Light Fluid",
+          "rank": 3.0
+        },
+        {
+          "name": "Supergoop! / Glowscreen",
+          "rank": 3.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.cerave.com",
+          "value": 0.5714
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "CeraVe",
+          "value": 0.7143
+        },
+        {
+          "name": "La Roche-Posay",
+          "value": 0.4286
+        },
+        {
+          "name": "Blue Lizard",
+          "value": 0.2857
+        },
+        {
+          "name": "Neutrogena",
+          "value": 0.2857
+        },
+        {
+          "name": "Supergoop",
+          "value": 0.2857
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "La Roche-Posay / Anthelios",
+          "value": 0.2857
+        },
+        {
+          "name": "Neutrogena / ULTRA SHEER®",
+          "value": 0.2857
+        },
+        {
+          "name": "CeraVe / AM Facial Moisturizing Lotion SPF 30",
+          "value": 0.2857
+        },
+        {
+          "name": "CeraVe / Hydrating Mineral Sunscreen SPF 50 Face Lotion",
+          "value": 0.2857
+        },
+        {
+          "name": "CeraVe / AM",
+          "value": 0.2857
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Neutrogena",
+          "value": 1.5
+        },
+        {
+          "name": "Supergoop",
+          "value": 1.5
+        },
+        {
+          "name": "La Roche-Posay",
+          "value": 2.0
+        },
+        {
+          "name": "Coppertone",
+          "value": 2.0
+        },
+        {
+          "name": "CeraVe",
+          "value": 2.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "La Roche-Posay / Anthelios XL SPF 50+ Ultra-Light Fluid",
+          "value": 1.0
+        },
+        {
+          "name": "La Roche-Posay / Anthelios tinted mineral",
+          "value": 1.0
+        },
+        {
+          "name": "CeraVe / Hydrating Mineral Sunscreen SPF 50 Face Lotion",
+          "value": 1.0
+        },
+        {
+          "name": "CeraVe / AM",
+          "value": 1.0
+        },
+        {
+          "name": "Supergoop / Unseen Sunscreen SPF 50",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Eucerin",
+          "rank": 4.0
+        },
+        {
+          "name": "EltaMD",
+          "rank": 6.0
+        },
+        {
+          "name": "Cetaphil",
+          "rank": 7.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "La Roche-Posay / Anthelios tinted mineral",
+          "rank": 1.0
+        },
+        {
+          "name": "La Roche-Posay / Anthelios Ultra Light Fluid Facial Sunscreen SPF 60",
+          "rank": 2.0
+        },
+        {
+          "name": "Neutrogena / HYDRO BOOST",
+          "rank": 2.0
+        },
+        {
+          "name": "CeraVe / Hydrating Mineral Sunscreen SPF 50 Tinted",
+          "rank": 2.0
+        },
+        {
+          "name": "Blue Lizard / Body SPF 50",
+          "rank": 3.0
+        }
+      ]
+    }
+  },
+  "brightening essence": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "incidecoder.com",
+          "value": 0.4167
+        },
+        {
+          "name": "skinsort.com",
+          "value": 0.3333
+        },
+        {
+          "name": "www.ulta.com",
+          "value": 0.25
+        },
+        {
+          "name": "boniik.com.au",
+          "value": 0.1667
+        },
+        {
+          "name": "kbeautyworld.com",
+          "value": 0.1667
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "COSRX",
+          "value": 0.3333
+        },
+        {
+          "name": "Olay",
+          "value": 0.3333
+        },
+        {
+          "name": "Caudalie",
+          "value": 0.25
+        },
+        {
+          "name": "Good Molecules",
+          "value": 0.1667
+        },
+        {
+          "name": "La Roche-Posay",
+          "value": 0.1667
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Caudalie / Vinoperfect Anti-Dark Spot Radiance Serum",
+          "value": 0.25
+        },
+        {
+          "name": "Caudalie / Vinoperfect",
+          "value": 0.25
+        },
+        {
+          "name": "Olay / Luminous",
+          "value": 0.25
+        },
+        {
+          "name": "Caudalie / Vinoperfect Concentrated Brightening Glycolic Essence",
+          "value": 0.1667
+        },
+        {
+          "name": "COSRX / Advanced Snail 96 Mucin Power Essence",
+          "value": 0.1667
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "COSRX",
+          "value": 1.0
+        },
+        {
+          "name": "Peach & Lily",
+          "value": 1.0
+        },
+        {
+          "name": "SOME BY MI",
+          "value": 1.0
+        },
+        {
+          "name": "Clarins",
+          "value": 1.0
+        },
+        {
+          "name": "SkinCeuticals",
+          "value": 1.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "COSRX / Advanced Snail 96 Mucin Power Essence",
+          "value": 1.0
+        },
+        {
+          "name": "COSRX / Galactomyces 95 Tone Balancing Essence",
+          "value": 1.0
+        },
+        {
+          "name": "Peach & Lily / Wild Dew Treatment Essence 3.38 Ulta Beauty Hydrating Paraben-Free Vegan For All Skin Types",
+          "value": 1.0
+        },
+        {
+          "name": "Olay / Regenerist Luminous Tone Perfecting Cream",
+          "value": 1.0
+        },
+        {
+          "name": "SOME BY MI / Yuja Niacin",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "The Ordinary",
+          "rank": 1.0
+        },
+        {
+          "name": "Peach Slices",
+          "rank": 2.0
+        },
+        {
+          "name": "Topicals",
+          "rank": 3.0
+        },
+        {
+          "name": "Naturium",
+          "rank": 3.0
+        },
+        {
+          "name": "Good Molecules",
+          "rank": 4.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "The Ordinary / Azelaic Acid Suspension 10%",
+          "rank": 1.0
+        },
+        {
+          "name": "Peach Slices / Redness Relief Azelaic Acid Serum",
+          "rank": 2.0
+        },
+        {
+          "name": "Topicals / Faded Serum",
+          "rank": 3.0
+        },
+        {
+          "name": "Naturium / Niacinamide Serum 12% Plus Zinc 2%",
+          "rank": 3.0
+        },
+        {
+          "name": "TIRTIR / CICA Care Essence 150ml",
+          "rank": 4.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.olay.com",
+          "value": 0.4286
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Olay",
+          "value": 0.4286
+        },
+        {
+          "name": "Peach & Lily",
+          "value": 0.2857
+        },
+        {
+          "name": "SOME BY MI",
+          "value": 0.2857
+        },
+        {
+          "name": "COSRX",
+          "value": 0.1429
+        },
+        {
+          "name": "Neogen",
+          "value": 0.1429
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Peach & Lily / Wild Dew Treatment Essence",
+          "value": 0.2857
+        },
+        {
+          "name": "Olay / Luminous Tone Perfecting Cream",
+          "value": 0.2857
+        },
+        {
+          "name": "SOME BY MI / YUJA NIACIN ANTI-BLEMISH SERUM 50ml",
+          "value": 0.2857
+        },
+        {
+          "name": "COSRX / Advanced Snail 96 Mucin Power Essence",
+          "value": 0.1429
+        },
+        {
+          "name": "Neogen / Real Ferment Micro Essence",
+          "value": 0.1429
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "COSRX",
+          "value": 1.0
+        },
+        {
+          "name": "Peach & Lily",
+          "value": 1.0
+        },
+        {
+          "name": "Olay",
+          "value": 1.0
+        },
+        {
+          "name": "Neogen",
+          "value": 2.0
+        },
+        {
+          "name": "Caudalie",
+          "value": 2.0
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "COSRX / Advanced Snail 96 Mucin Power Essence",
+          "value": 1.0
+        },
+        {
+          "name": "Peach & Lily / Wild Dew Treatment Essence",
+          "value": 1.0
+        },
+        {
+          "name": "Olay / Luminous Tone Perfecting Cream",
+          "value": 1.0
+        },
+        {
+          "name": "Olay / Vitamin C + Peptide 24 Brightening Serum",
+          "value": 1.0
+        },
+        {
+          "name": "Olay / Luminous",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "SkinCeuticals",
+          "rank": 2.0
+        }
+      ],
+      "uncited_products": [
+        {
+          "name": "COSRX / Advanced Snail 96 Mucin Power Essence",
+          "rank": 1.0
+        },
+        {
+          "name": "SkinCeuticals / Discoloration Defense",
+          "rank": 1.0
+        },
+        {
+          "name": "Neogen / Real Ferment Micro Essence",
+          "rank": 2.0
+        },
+        {
+          "name": "Olay / Vitamin C Brightening Serum",
+          "rank": 2.0
+        }
+      ]
+    }
+  },
+  "VMS (Vitamins, Minerals, and Supplements)": {
+    "gemini": {
+      "domain_hr": [
+        {
+          "name": "www.healthline.com",
+          "value": 0.4286
+        },
+        {
+          "name": "www.gardenoflife.com",
+          "value": 0.2857
+        },
+        {
+          "name": "www.reddit.com",
+          "value": 0.2857
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "Pure Encapsulations",
+          "value": 0.2857
+        },
+        {
+          "name": "Garden of Life",
+          "value": 0.2857
+        },
+        {
+          "name": "Nordic Naturals",
+          "value": 0.2857
+        },
+        {
+          "name": "Nature Made",
+          "value": 0.2857
+        },
+        {
+          "name": "NOW Foods",
+          "value": 0.2857
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Pure Encapsulations / Pure",
+          "value": 0.1429
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Nordic Naturals",
+          "value": 1.0
+        },
+        {
+          "name": "Life Extension",
+          "value": 1.0
+        },
+        {
+          "name": "Kirkland Signature",
+          "value": 1.0
+        },
+        {
+          "name": "Pure Encapsulations",
+          "value": 1.5
+        },
+        {
+          "name": "Garden of Life",
+          "value": 1.5
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Pure Encapsulations / Pure",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [],
+      "uncited_products": [
+        {
+          "name": "Pure Encapsulations / Pure",
+          "rank": 1.0
+        }
+      ]
+    },
+    "gpt": {
+      "domain_hr": [
+        {
+          "name": "www.consumerlab.com",
+          "value": 0.4
+        },
+        {
+          "name": "www.gardenoflife.com",
+          "value": 0.2
+        },
+        {
+          "name": "www.naturemade.com",
+          "value": 0.2
+        },
+        {
+          "name": "www.nordic.com",
+          "value": 0.2
+        },
+        {
+          "name": "www.nowfoods.com",
+          "value": 0.2
+        }
+      ],
+      "brand_hr": [
+        {
+          "name": "NOW Foods",
+          "value": 0.6
+        },
+        {
+          "name": "Nature Made",
+          "value": 0.5
+        },
+        {
+          "name": "Pure Encapsulations",
+          "value": 0.5
+        },
+        {
+          "name": "Kirkland Signature",
+          "value": 0.4
+        },
+        {
+          "name": "Life Extension",
+          "value": 0.4
+        }
+      ],
+      "product_hr": [
+        {
+          "name": "Garden of Life / Garden Life Organics",
+          "value": 0.1
+        }
+      ],
+      "brand_rank": [
+        {
+          "name": "Nature Made",
+          "value": 2.0
+        },
+        {
+          "name": "Kirkland Signature",
+          "value": 2.75
+        },
+        {
+          "name": "Klean Athlete",
+          "value": 3.0
+        },
+        {
+          "name": "NOW Foods",
+          "value": 3.1667
+        },
+        {
+          "name": "Garden of Life",
+          "value": 3.3333
+        }
+      ],
+      "product_rank": [
+        {
+          "name": "Garden of Life / Garden Life Organics",
+          "value": 1.0
+        }
+      ],
+      "uncited_brands": [
+        {
+          "name": "Klean Athlete",
+          "rank": 3.0
+        },
+        {
+          "name": "NOW Sports",
+          "rank": 5.0
+        },
+        {
+          "name": "Puritan’s Pride",
+          "rank": 5.0
+        },
+        {
+          "name": "Sports Research",
+          "rank": 5.0
+        },
+        {
+          "name": "Nature’s Way",
+          "rank": 8.0
+        }
+      ],
+      "uncited_products": []
+    }
+  }
+}

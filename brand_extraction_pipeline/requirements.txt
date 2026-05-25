@@ -1,0 +1,24 @@
+# API请求
+requests>=2.31.0
+
+# 网页爬取
+selenium>=4.15.0  # 优先方法：真实浏览器模拟
+curl-cffi>=0.5.0  # 备选方法：TLS指纹模拟
+
+# HTML解析和文本提取
+beautifulsoup4>=4.12.0
+html2text>=2020.1.16
+readability-lxml>=0.8.1
+
+# JSON处理（Python内置，但列出以示依赖）
+# json - 内置库
+
+# 正则表达式（Python内置）
+# re - 内置库
+
+# 可选：日志和进度条
+tqdm>=4.66.0
+
+# 可选：更好的命令行参数解析（Python内置argparse已够用）
+# click>=8.1.0
+
